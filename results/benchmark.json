@@ -1,0 +1,22 @@
+{
+  "model": "D:\\submission\\Glove-Bare-Hand-Detection\\models\\best.pt",
+  "images_benchmarked": 109,
+  "image_size": 640,
+  "confidence_threshold": 0.5,
+  "model_size_mb": 6.1,
+  "parameters": 3077609,
+  "latency_ms": {
+    "average_total": 35.121,
+    "median_total": 22.124,
+    "preprocess": 4.197,
+    "inference": 14.911,
+    "postprocess": 4.653
+  },
+  "performance": {
+    "fps": 28.473
+  },
+  "detections": {
+    "total": 103,
+    "average_per_image": 0.945
+  }
+}

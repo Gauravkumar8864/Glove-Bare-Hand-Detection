@@ -1,0 +1,52 @@
+{
+  "model": "D:\\submission\\Glove-Bare-Hand-Detection\\models\\best.pt",
+  "dataset": "D:\\submission\\Gloves_BareHands_OBB_v2",
+  "images": 109,
+  "confidence_threshold": 0.35,
+  "iou_threshold": 0.5,
+  "class_order": [
+    "gloves",
+    "no-gloves",
+    "background"
+  ],
+  "confusion_matrix": [
+    [
+      64,
+      0,
+      0
+    ],
+    [
+      0,
+      34,
+      4
+    ],
+    [
+      19,
+      9,
+      0
+    ]
+  ],
+  "overall": {
+    "TP": 98,
+    "FP": 28,
+    "FN": 4
+  },
+  "per_class": {
+    "gloves": {
+      "TP": 64,
+      "FP": 19,
+      "FN": 0,
+      "precision": 0.7711,
+      "recall": 1.0,
+      "f1": 0.8707
+    },
+    "no-gloves": {
+      "TP": 34,
+      "FP": 9,
+      "FN": 4,
+      "precision": 0.7907,
+      "recall": 0.8947,
+      "f1": 0.8395
+    }
+  }
+}

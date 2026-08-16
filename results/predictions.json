@@ -1,0 +1,4967 @@
+{
+  "model": "D:\\submission\\Glove-Bare-Hand-Detection\\models\\best.pt",
+  "confidence_threshold": 0.35,
+  "image_size": 640,
+  "images_processed": 109,
+  "results": [
+    {
+      "filename": "1596375200332_jpg.rf.8574268208347bc54f02ddb9c2c2078e.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.449551,
+          "obb": {
+            "center_x": 271.22,
+            "center_y": 271.19,
+            "width": 549.95,
+            "height": 403.85,
+            "angle_radians": 0.007558
+          },
+          "polygon": [
+            [
+              544.66,
+              475.18
+            ],
+            [
+              547.71,
+              71.35
+            ],
+            [
+              -2.22,
+              67.19
+            ],
+            [
+              -5.27,
+              471.03
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 127.699,
+        "inference": 10.191,
+        "postprocess": 129.199
+      }
+    },
+    {
+      "filename": "1596466851835_jpg.rf.00d50709572f544b4c13fe537ce041a8.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 1.924,
+        "inference": 67.901,
+        "postprocess": 0.412
+      }
+    },
+    {
+      "filename": "1596466943001_jpg.rf.d2f78199511ab57d0863a4a83c9e35c3.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 1.829,
+        "inference": 9.458,
+        "postprocess": 0.476
+      }
+    },
+    {
+      "filename": "1596467090157_jpg.rf.a364f926a7384cce3ad97d17376c995f.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 1.755,
+        "inference": 9.722,
+        "postprocess": 0.482
+      }
+    },
+    {
+      "filename": "1596467116978_jpg.rf.5620fa02fa67141e08518fce1b39081b.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 1.771,
+        "inference": 10.241,
+        "postprocess": 0.499
+      }
+    },
+    {
+      "filename": "1596467216616_jpg.rf.0a5740e64fe4c91a8464e229499c9bb8.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.098,
+        "inference": 10.931,
+        "postprocess": 0.53
+      }
+    },
+    {
+      "filename": "1596468428193_jpg.rf.756485b1c8974c33851f5f94d4468058.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.514,
+        "inference": 19.857,
+        "postprocess": 1.214
+      }
+    },
+    {
+      "filename": "1596612121382_jpg.rf.4f297287b3a78b59fe8d6a6c4c4e39a1.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.414979,
+          "obb": {
+            "center_x": 2422.44,
+            "center_y": 2202.14,
+            "width": 1403.09,
+            "height": 524.61,
+            "angle_radians": 0.008851
+          },
+          "polygon": [
+            [
+              3121.64,
+              2470.64
+            ],
+            [
+              3126.28,
+              1946.05
+            ],
+            [
+              1723.25,
+              1933.63
+            ],
+            [
+              1718.6,
+              2458.22
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 2.304,
+        "inference": 47.586,
+        "postprocess": 4.359
+      }
+    },
+    {
+      "filename": "1596612247594_jpg.rf.faeea38414b0a9a6ba12f819ac8c7a1f.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 3.328,
+        "inference": 9.584,
+        "postprocess": 0.451
+      }
+    },
+    {
+      "filename": "1596612389369_jpg.rf.9f6010e1373d8d34e0377b8dd44224ac.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.67,
+        "inference": 12.047,
+        "postprocess": 0.531
+      }
+    },
+    {
+      "filename": "1596612480550_jpg.rf.1055791ed6677603ef7cbb536c5988a1.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.976,
+        "inference": 9.558,
+        "postprocess": 0.462
+      }
+    },
+    {
+      "filename": "1596612534922_jpg.rf.0ce17bf524c5674c8ff57856d74f1aa7.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.443,
+        "inference": 10.151,
+        "postprocess": 0.473
+      }
+    },
+    {
+      "filename": "1596626687952_jpg.rf.84acfb69d0f9b3ff76ebc6ec89127454.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.641,
+        "inference": 34.135,
+        "postprocess": 0.579
+      }
+    },
+    {
+      "filename": "1596676209065_jpg.rf.3df036f30841025b862af0b7d2a63e13.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 3.253,
+        "inference": 10.57,
+        "postprocess": 0.388
+      }
+    },
+    {
+      "filename": "1596679436020_jpg.rf.e84bc1df7b219cc4b7c45c600f0da37b.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 1.891,
+        "inference": 40.818,
+        "postprocess": 0.528
+      }
+    },
+    {
+      "filename": "1596679443378_jpg.rf.ee115377321530bb5ebb7aec364cd5a0.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.483,
+        "inference": 12.592,
+        "postprocess": 0.576
+      }
+    },
+    {
+      "filename": "1596679522099_jpg.rf.16a0b216d0daf1a515b60c08501b4512.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.415,
+        "inference": 11.663,
+        "postprocess": 0.44
+      }
+    },
+    {
+      "filename": "1596707552763_jpg.rf.d326d86b7f4649d3b7e6444c8c26840c.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.876,
+        "inference": 12.162,
+        "postprocess": 0.428
+      }
+    },
+    {
+      "filename": "1597258673053_jpg.rf.414012db95a283a5faaec9ec73cf075c.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 2.741,
+        "inference": 10.525,
+        "postprocess": 0.509
+      }
+    },
+    {
+      "filename": "1597258987884_jpg.rf.c229457ea1c0e851e48172a441783ac8.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 3.264,
+        "inference": 22.49,
+        "postprocess": 0.572
+      }
+    },
+    {
+      "filename": "1597338709252_jpg.rf.40488cd14b8793aadceece43b5fef71a.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 3.722,
+        "inference": 23.151,
+        "postprocess": 0.785
+      }
+    },
+    {
+      "filename": "1597378929786_jpg.rf.890a9f495242a66902bc189093c05956.jpg",
+      "detections": [],
+      "detection_count": 0,
+      "speed_ms": {
+        "preprocess": 3.893,
+        "inference": 23.229,
+        "postprocess": 0.559
+      }
+    },
+    {
+      "filename": "20220225_104617_jpg.rf.435cb195c7898e89ba40ea842ad05524.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.890485,
+          "obb": {
+            "center_x": 208.23,
+            "center_y": 162.27,
+            "width": 312.87,
+            "height": 175.75,
+            "angle_radians": 0.007739
+          },
+          "polygon": [
+            [
+              363.98,
+              251.35
+            ],
+            [
+              365.34,
+              75.61
+            ],
+            [
+              52.48,
+              73.19
+            ],
+            [
+              51.12,
+              248.93
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.477,
+        "inference": 44.335,
+        "postprocess": 4.502
+      }
+    },
+    {
+      "filename": "gloves-101_jpg.rf.00d5b2160941823709b495e2b4d63081.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.620668,
+          "obb": {
+            "center_x": 221.14,
+            "center_y": 224.0,
+            "width": 403.73,
+            "height": 377.72,
+            "angle_radians": 0.026795
+          },
+          "polygon": [
+            [
+              417.87,
+              418.19
+            ],
+            [
+              427.99,
+              40.61
+            ],
+            [
+              24.41,
+              29.8
+            ],
+            [
+              14.29,
+              407.38
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.241,
+        "inference": 30.08,
+        "postprocess": 3.922
+      }
+    },
+    {
+      "filename": "gloves-111_jpg.rf.f295784210311d4dcdb5427148b26c35.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.690253,
+          "obb": {
+            "center_x": 309.7,
+            "center_y": 181.33,
+            "width": 203.73,
+            "height": 321.95,
+            "angle_radians": 0.00872
+          },
+          "polygon": [
+            [
+              410.16,
+              343.18
+            ],
+            [
+              412.97,
+              21.25
+            ],
+            [
+              209.24,
+              19.47
+            ],
+            [
+              206.44,
+              341.4
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.580438,
+          "obb": {
+            "center_x": 105.89,
+            "center_y": 192.31,
+            "width": 181.34,
+            "height": 352.49,
+            "angle_radians": 0.007783
+          },
+          "polygon": [
+            [
+              195.18,
+              369.25
+            ],
+            [
+              197.93,
+              16.78
+            ],
+            [
+              16.59,
+              15.37
+            ],
+            [
+              13.85,
+              367.84
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 6.911,
+        "inference": 30.195,
+        "postprocess": 4.872
+      }
+    },
+    {
+      "filename": "gloves-113_jpg.rf.aaf28d4ab6b931cd898d78e8357f35ed.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.729533,
+          "obb": {
+            "center_x": 222.71,
+            "center_y": 200.19,
+            "width": 374.48,
+            "height": 350.1,
+            "angle_radians": 0.022515
+          },
+          "polygon": [
+            [
+              405.96,
+              379.41
+            ],
+            [
+              413.84,
+              29.4
+            ],
+            [
+              39.46,
+              20.97
+            ],
+            [
+              31.58,
+              370.98
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.699,
+        "inference": 27.756,
+        "postprocess": 4.139
+      }
+    },
+    {
+      "filename": "gloves-135_jpg.rf.83534c23f709262d8362f0ac7da30094.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.808304,
+          "obb": {
+            "center_x": 225.71,
+            "center_y": 155.78,
+            "width": 233.46,
+            "height": 241.47,
+            "angle_radians": 0.011004
+          },
+          "polygon": [
+            [
+              341.11,
+              277.79
+            ],
+            [
+              343.77,
+              36.34
+            ],
+            [
+              110.32,
+              33.77
+            ],
+            [
+              107.66,
+              275.22
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 4.74,
+        "inference": 28.131,
+        "postprocess": 5.443
+      }
+    },
+    {
+      "filename": "gloves-14_jpg.rf.d9f047c0b0264656b2a24f954ecad0e1.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.5875,
+          "obb": {
+            "center_x": 316.25,
+            "center_y": 205.03,
+            "width": 206.61,
+            "height": 329.61,
+            "angle_radians": 0.004334
+          },
+          "polygon": [
+            [
+              418.84,
+              370.29
+            ],
+            [
+              420.27,
+              40.68
+            ],
+            [
+              213.66,
+              39.78
+            ],
+            [
+              212.23,
+              369.39
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.539466,
+          "obb": {
+            "center_x": 114.36,
+            "center_y": 266.42,
+            "width": 204.15,
+            "height": 317.95,
+            "angle_radians": 0.010774
+          },
+          "polygon": [
+            [
+              214.71,
+              426.48
+            ],
+            [
+              218.14,
+              108.56
+            ],
+            [
+              14.0,
+              106.36
+            ],
+            [
+              10.58,
+              424.28
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 6.502,
+        "inference": 27.627,
+        "postprocess": 8.127
+      }
+    },
+    {
+      "filename": "gloves-158_jpg.rf.5a6136b0ee946a513e3169d067a66f71.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.77228,
+          "obb": {
+            "center_x": 197.99,
+            "center_y": 126.96,
+            "width": 174.46,
+            "height": 228.11,
+            "angle_radians": 0.013856
+          },
+          "polygon": [
+            [
+              283.63,
+              242.21
+            ],
+            [
+              286.79,
+              14.12
+            ],
+            [
+              112.35,
+              11.71
+            ],
+            [
+              109.19,
+              239.8
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.696,
+        "inference": 27.493,
+        "postprocess": 3.78
+      }
+    },
+    {
+      "filename": "gloves-162_jpg.rf.00da9da950e6d4735d47ff147966336c.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.672875,
+          "obb": {
+            "center_x": 233.53,
+            "center_y": 221.64,
+            "width": 330.37,
+            "height": 337.83,
+            "angle_radians": 0.015151
+          },
+          "polygon": [
+            [
+              396.14,
+              393.04
+            ],
+            [
+              401.26,
+              55.25
+            ],
+            [
+              70.93,
+              50.25
+            ],
+            [
+              65.81,
+              388.04
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.579,
+        "inference": 27.313,
+        "postprocess": 3.757
+      }
+    },
+    {
+      "filename": "gloves-171_jpg.rf.767a0d390507dfce6de61ad6da500c91.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.594506,
+          "obb": {
+            "center_x": 235.16,
+            "center_y": 195.73,
+            "width": 352.3,
+            "height": 359.8,
+            "angle_radians": 0.005508
+          },
+          "polygon": [
+            [
+              410.31,
+              376.6
+            ],
+            [
+              412.29,
+              16.8
+            ],
+            [
+              60.0,
+              14.86
+            ],
+            [
+              58.02,
+              374.66
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.157,
+        "inference": 16.918,
+        "postprocess": 4.228
+      }
+    },
+    {
+      "filename": "gloves-172_jpg.rf.f6effc76a946874095ba52ff51c561bc.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.434131,
+          "obb": {
+            "center_x": 163.44,
+            "center_y": 234.24,
+            "width": 394.22,
+            "height": 339.62,
+            "angle_radians": 0.011189
+          },
+          "polygon": [
+            [
+              358.64,
+              406.24
+            ],
+            [
+              362.44,
+              66.64
+            ],
+            [
+              -31.76,
+              62.23
+            ],
+            [
+              -35.56,
+              401.83
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.246,
+        "inference": 11.631,
+        "postprocess": 3.645
+      }
+    },
+    {
+      "filename": "gloves-1_jpg.rf.1ddb62f4cac5149af441cb72720e4e12.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.505484,
+          "obb": {
+            "center_x": 227.13,
+            "center_y": 163.24,
+            "width": 391.25,
+            "height": 352.26,
+            "angle_radians": 0.021932
+          },
+          "polygon": [
+            [
+              418.85,
+              343.61
+            ],
+            [
+              426.58,
+              -8.56
+            ],
+            [
+              35.42,
+              -17.14
+            ],
+            [
+              27.69,
+              335.03
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.082,
+        "inference": 14.492,
+        "postprocess": 3.61
+      }
+    },
+    {
+      "filename": "gloves-21_jpg.rf.47c5a55866fb487136b5b39b96aca0e6.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.365708,
+          "obb": {
+            "center_x": 228.28,
+            "center_y": 142.51,
+            "width": 81.52,
+            "height": 160.55,
+            "angle_radians": 0.007431
+          },
+          "polygon": [
+            [
+              268.45,
+              223.08
+            ],
+            [
+              269.64,
+              62.54
+            ],
+            [
+              188.12,
+              61.93
+            ],
+            [
+              186.93,
+              222.48
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 4.367,
+        "inference": 11.781,
+        "postprocess": 6.487
+      }
+    },
+    {
+      "filename": "gloves-255_jpg.rf.2afb1232bd447de9ae9453e4bbc05b6b.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.790976,
+          "obb": {
+            "center_x": 326.43,
+            "center_y": 368.9,
+            "width": 97.37,
+            "height": 94.01,
+            "angle_radians": 0.009628
+          },
+          "polygon": [
+            [
+              374.66,
+              416.36
+            ],
+            [
+              375.56,
+              322.36
+            ],
+            [
+              278.2,
+              321.43
+            ],
+            [
+              277.29,
+              415.43
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.766586,
+          "obb": {
+            "center_x": 347.39,
+            "center_y": 229.6,
+            "width": 80.61,
+            "height": 103.4,
+            "angle_radians": 0.006816
+          },
+          "polygon": [
+            [
+              387.34,
+              281.57
+            ],
+            [
+              388.04,
+              178.17
+            ],
+            [
+              307.43,
+              177.62
+            ],
+            [
+              306.73,
+              281.02
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.757783,
+          "obb": {
+            "center_x": 43.56,
+            "center_y": 203.71,
+            "width": 66.55,
+            "height": 164.84,
+            "angle_radians": 0.006654
+          },
+          "polygon": [
+            [
+              76.29,
+              286.35
+            ],
+            [
+              77.39,
+              121.51
+            ],
+            [
+              10.84,
+              121.07
+            ],
+            [
+              9.74,
+              285.91
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.757133,
+          "obb": {
+            "center_x": 377.68,
+            "center_y": 65.04,
+            "width": 68.88,
+            "height": 142.21,
+            "angle_radians": 0.009532
+          },
+          "polygon": [
+            [
+              411.44,
+              136.47
+            ],
+            [
+              412.8,
+              -5.73
+            ],
+            [
+              343.92,
+              -6.39
+            ],
+            [
+              342.56,
+              135.81
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.736546,
+          "obb": {
+            "center_x": 231.84,
+            "center_y": 70.63,
+            "width": 95.54,
+            "height": 105.17,
+            "angle_radians": 0.006509
+          },
+          "polygon": [
+            [
+              279.27,
+              123.53
+            ],
+            [
+              279.95,
+              18.36
+            ],
+            [
+              184.42,
+              17.73
+            ],
+            [
+              183.73,
+              122.91
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.702232,
+          "obb": {
+            "center_x": 36.66,
+            "center_y": 115.94,
+            "width": 41.68,
+            "height": 51.71,
+            "angle_radians": 0.020283
+          },
+          "polygon": [
+            [
+              56.98,
+              142.21
+            ],
+            [
+              58.02,
+              90.52
+            ],
+            [
+              16.35,
+              89.67
+            ],
+            [
+              15.3,
+              141.37
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.688611,
+          "obb": {
+            "center_x": 237.78,
+            "center_y": 381.99,
+            "width": 68.2,
+            "height": 77.46,
+            "angle_radians": 0.009969
+          },
+          "polygon": [
+            [
+              271.49,
+              421.06
+            ],
+            [
+              272.26,
+              343.6
+            ],
+            [
+              204.06,
+              342.92
+            ],
+            [
+              203.29,
+              420.38
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.576025,
+          "obb": {
+            "center_x": 398.39,
+            "center_y": 363.26,
+            "width": 43.09,
+            "height": 53.37,
+            "angle_radians": 0.079516
+          },
+          "polygon": [
+            [
+              417.75,
+              391.57
+            ],
+            [
+              421.99,
+              338.36
+            ],
+            [
+              379.04,
+              334.94
+            ],
+            [
+              374.8,
+              388.15
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.54291,
+          "obb": {
+            "center_x": 69.58,
+            "center_y": 321.77,
+            "width": 78.91,
+            "height": 76.13,
+            "angle_radians": 0.010209
+          },
+          "polygon": [
+            [
+              108.64,
+              360.24
+            ],
+            [
+              109.42,
+              284.11
+            ],
+            [
+              30.52,
+              283.31
+            ],
+            [
+              29.74,
+              359.44
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.506877,
+          "obb": {
+            "center_x": 84.36,
+            "center_y": 40.76,
+            "width": 58.34,
+            "height": 121.59,
+            "angle_radians": 0.011826
+          },
+          "polygon": [
+            [
+              112.81,
+              101.9
+            ],
+            [
+              114.25,
+              -19.68
+            ],
+            [
+              55.91,
+              -20.37
+            ],
+            [
+              54.47,
+              101.21
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.462492,
+          "obb": {
+            "center_x": 228.37,
+            "center_y": 209.43,
+            "width": 113.7,
+            "height": 141.48,
+            "angle_radians": 0.017365
+          },
+          "polygon": [
+            [
+              283.98,
+              281.15
+            ],
+            [
+              286.44,
+              139.69
+            ],
+            [
+              172.76,
+              137.71
+            ],
+            [
+              170.3,
+              279.18
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.428727,
+          "obb": {
+            "center_x": 396.65,
+            "center_y": 345.24,
+            "width": 46.23,
+            "height": 138.71,
+            "angle_radians": 0.017243
+          },
+          "polygon": [
+            [
+              418.57,
+              414.98
+            ],
+            [
+              420.96,
+              276.29
+            ],
+            [
+              374.74,
+              275.49
+            ],
+            [
+              372.35,
+              414.18
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.408939,
+          "obb": {
+            "center_x": 115.56,
+            "center_y": 197.69,
+            "width": 45.6,
+            "height": 145.42,
+            "angle_radians": 0.004246
+          },
+          "polygon": [
+            [
+              138.05,
+              270.49
+            ],
+            [
+              138.67,
+              125.07
+            ],
+            [
+              93.07,
+              124.88
+            ],
+            [
+              92.45,
+              270.3
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.366331,
+          "obb": {
+            "center_x": 202.53,
+            "center_y": 312.23,
+            "width": 38.92,
+            "height": 60.39,
+            "angle_radians": -0.013734
+          },
+          "polygon": [
+            [
+              222.4,
+              342.16
+            ],
+            [
+              221.57,
+              281.77
+            ],
+            [
+              182.65,
+              282.31
+            ],
+            [
+              183.48,
+              342.69
+            ]
+          ]
+        }
+      ],
+      "detection_count": 14,
+      "speed_ms": {
+        "preprocess": 6.289,
+        "inference": 10.223,
+        "postprocess": 4.818
+      }
+    },
+    {
+      "filename": "gloves-290_jpg.rf.61bd5a5b7e97eb9c6a2137114f3902ad.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.665039,
+          "obb": {
+            "center_x": 217.65,
+            "center_y": 207.08,
+            "width": 331.89,
+            "height": 348.07,
+            "angle_radians": 0.012569
+          },
+          "polygon": [
+            [
+              381.39,
+              383.19
+            ],
+            [
+              385.77,
+              35.14
+            ],
+            [
+              53.9,
+              30.97
+            ],
+            [
+              49.53,
+              379.02
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.223,
+        "inference": 24.994,
+        "postprocess": 5.244
+      }
+    },
+    {
+      "filename": "gloves-293_jpg.rf.2a06cef6a7a7ffc8296f7634933d22b5.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.823348,
+          "obb": {
+            "center_x": 218.14,
+            "center_y": 217.31,
+            "width": 381.03,
+            "height": 342.91,
+            "angle_radians": 0.01791
+          },
+          "polygon": [
+            [
+              405.55,
+              392.15
+            ],
+            [
+              411.69,
+              49.29
+            ],
+            [
+              30.72,
+              42.47
+            ],
+            [
+              24.58,
+              385.32
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.139,
+        "inference": 16.646,
+        "postprocess": 4.788
+      }
+    },
+    {
+      "filename": "gloves-296_jpg.rf.2a4c42d05a6b040287eeb4863da2f076.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.596693,
+          "obb": {
+            "center_x": 240.91,
+            "center_y": 68.76,
+            "width": 265.44,
+            "height": 135.46,
+            "angle_radians": 0.005108
+          },
+          "polygon": [
+            [
+              373.28,
+              137.16
+            ],
+            [
+              373.97,
+              1.71
+            ],
+            [
+              108.54,
+              0.35
+            ],
+            [
+              107.85,
+              135.81
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.545798,
+          "obb": {
+            "center_x": 214.86,
+            "center_y": 345.95,
+            "width": 280.87,
+            "height": 129.09,
+            "angle_radians": 0.015528
+          },
+          "polygon": [
+            [
+              354.27,
+              412.67
+            ],
+            [
+              356.28,
+              283.59
+            ],
+            [
+              75.44,
+              279.23
+            ],
+            [
+              73.44,
+              408.3
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 7.141,
+        "inference": 14.215,
+        "postprocess": 4.24
+      }
+    },
+    {
+      "filename": "gloves-297_jpg.rf.8a3a700864ee3fdb332bc80b3066710c.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.598366,
+          "obb": {
+            "center_x": 226.54,
+            "center_y": 186.13,
+            "width": 390.03,
+            "height": 358.92,
+            "angle_radians": 0.020755
+          },
+          "polygon": [
+            [
+              417.79,
+              369.6
+            ],
+            [
+              425.24,
+              10.76
+            ],
+            [
+              35.29,
+              2.66
+            ],
+            [
+              27.84,
+              361.5
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.915,
+        "inference": 10.106,
+        "postprocess": 5.651
+      }
+    },
+    {
+      "filename": "gloves-318_jpg.rf.ecb4e940da347ee9fa95317a768f207b.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.375179,
+          "obb": {
+            "center_x": 258.34,
+            "center_y": 201.11,
+            "width": 386.38,
+            "height": 349.54,
+            "angle_radians": 0.007273
+          },
+          "polygon": [
+            [
+              450.25,
+              377.28
+            ],
+            [
+              452.79,
+              27.75
+            ],
+            [
+              66.43,
+              24.94
+            ],
+            [
+              63.88,
+              374.47
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.792,
+        "inference": 9.669,
+        "postprocess": 5.687
+      }
+    },
+    {
+      "filename": "gloves-327_jpg.rf.f57a383cf6a985ab9a84c25a875bfa33.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.666876,
+          "obb": {
+            "center_x": 211.06,
+            "center_y": 230.99,
+            "width": 375.1,
+            "height": 338.94,
+            "angle_radians": 0.019153
+          },
+          "polygon": [
+            [
+              395.33,
+              404.01
+            ],
+            [
+              401.82,
+              65.14
+            ],
+            [
+              26.79,
+              57.96
+            ],
+            [
+              20.3,
+              396.83
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.388,
+        "inference": 12.148,
+        "postprocess": 3.979
+      }
+    },
+    {
+      "filename": "gloves-339_jpg.rf.f3f97c735ba19c5503adf7fc858c41f7.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.489451,
+          "obb": {
+            "center_x": 241.99,
+            "center_y": 166.63,
+            "width": 387.13,
+            "height": 309.16,
+            "angle_radians": 0.01492
+          },
+          "polygon": [
+            [
+              433.23,
+              324.08
+            ],
+            [
+              437.84,
+              14.96
+            ],
+            [
+              50.75,
+              9.18
+            ],
+            [
+              46.14,
+              318.31
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.028,
+        "inference": 15.248,
+        "postprocess": 3.889
+      }
+    },
+    {
+      "filename": "gloves-402_jpg.rf.fce82f7514dee6149a7cd99a75ae0680.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.708569,
+          "obb": {
+            "center_x": 208.89,
+            "center_y": 229.97,
+            "width": 379.0,
+            "height": 311.34,
+            "angle_radians": 0.016546
+          },
+          "polygon": [
+            [
+              395.78,
+              388.75
+            ],
+            [
+              400.93,
+              77.45
+            ],
+            [
+              21.99,
+              71.18
+            ],
+            [
+              16.84,
+              382.48
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 3.944,
+        "inference": 15.12,
+        "postprocess": 5.504
+      }
+    },
+    {
+      "filename": "gloves-40_jpg.rf.c8b46652b5afdc113c1c3163bde598f7.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.654691,
+          "obb": {
+            "center_x": 253.9,
+            "center_y": 210.59,
+            "width": 363.45,
+            "height": 307.53,
+            "angle_radians": 0.005087
+          },
+          "polygon": [
+            [
+              434.84,
+              365.28
+            ],
+            [
+              436.4,
+              57.75
+            ],
+            [
+              72.96,
+              55.9
+            ],
+            [
+              71.39,
+              363.43
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.091,
+        "inference": 13.427,
+        "postprocess": 4.199
+      }
+    },
+    {
+      "filename": "gloves-414_jpg.rf.278ddccb8dd0f3fe3dbc9c9286c253f2.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.458156,
+          "obb": {
+            "center_x": 183.39,
+            "center_y": 256.91,
+            "width": 364.4,
+            "height": 342.25,
+            "angle_radians": 0.010974
+          },
+          "polygon": [
+            [
+              363.7,
+              430.03
+            ],
+            [
+              367.45,
+              87.8
+            ],
+            [
+              3.07,
+              83.8
+            ],
+            [
+              -0.68,
+              426.03
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.416273,
+          "obb": {
+            "center_x": 261.13,
+            "center_y": 172.3,
+            "width": 330.77,
+            "height": 315.14,
+            "angle_radians": -0.006659
+          },
+          "polygon": [
+            [
+              427.56,
+              328.76
+            ],
+            [
+              425.46,
+              13.63
+            ],
+            [
+              94.7,
+              15.84
+            ],
+            [
+              96.8,
+              330.97
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 5.492,
+        "inference": 13.02,
+        "postprocess": 3.851
+      }
+    },
+    {
+      "filename": "gloves-417_jpg.rf.1e9ab199edc229224c773af355da3972.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.749822,
+          "obb": {
+            "center_x": 239.37,
+            "center_y": 176.58,
+            "width": 263.41,
+            "height": 334.95,
+            "angle_radians": 0.003109
+          },
+          "polygon": [
+            [
+              370.55,
+              344.47
+            ],
+            [
+              371.59,
+              9.52
+            ],
+            [
+              108.18,
+              8.7
+            ],
+            [
+              107.14,
+              343.65
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.535,
+        "inference": 14.03,
+        "postprocess": 3.779
+      }
+    },
+    {
+      "filename": "IMG20220224160925_jpg.rf.7b0094917147be3a872ebdd2d634202c.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.900758,
+          "obb": {
+            "center_x": 209.8,
+            "center_y": 210.17,
+            "width": 325.89,
+            "height": 305.54,
+            "angle_radians": 0.026539
+          },
+          "polygon": [
+            [
+              368.63,
+              367.22
+            ],
+            [
+              376.74,
+              61.78
+            ],
+            [
+              50.97,
+              53.13
+            ],
+            [
+              42.86,
+              358.57
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.448497,
+          "obb": {
+            "center_x": 19.44,
+            "center_y": 83.4,
+            "width": 44.48,
+            "height": 191.9,
+            "angle_radians": 0.013049
+          },
+          "polygon": [
+            [
+              40.42,
+              179.63
+            ],
+            [
+              42.93,
+              -12.25
+            ],
+            [
+              -1.54,
+              -12.83
+            ],
+            [
+              -4.05,
+              179.05
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 7.945,
+        "inference": 16.213,
+        "postprocess": 5.655
+      }
+    },
+    {
+      "filename": "IMG20220224160936_jpg.rf.7317886f8299f4075ce33f5e51577f68.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.925232,
+          "obb": {
+            "center_x": 252.15,
+            "center_y": 192.24,
+            "width": 229.38,
+            "height": 256.49,
+            "angle_radians": 0.036029
+          },
+          "polygon": [
+            [
+              362.15,
+              324.53
+            ],
+            [
+              371.39,
+              68.21
+            ],
+            [
+              142.16,
+              59.94
+            ],
+            [
+              132.92,
+              316.27
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.363643,
+          "obb": {
+            "center_x": 335.79,
+            "center_y": 346.13,
+            "width": 149.48,
+            "height": 151.59,
+            "angle_radians": 0.029776
+          },
+          "polygon": [
+            [
+              408.24,
+              424.12
+            ],
+            [
+              412.76,
+              272.59
+            ],
+            [
+              263.34,
+              268.14
+            ],
+            [
+              258.82,
+              419.67
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 11.672,
+        "inference": 18.991,
+        "postprocess": 8.404
+      }
+    },
+    {
+      "filename": "IMG20220224162651_jpg.rf.34446306cea0a994ae451229327f5d9d.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.933867,
+          "obb": {
+            "center_x": 279.46,
+            "center_y": 263.13,
+            "width": 249.45,
+            "height": 186.6,
+            "angle_radians": 0.009478
+          },
+          "polygon": [
+            [
+              403.29,
+              357.61
+            ],
+            [
+              405.06,
+              171.01
+            ],
+            [
+              155.62,
+              168.65
+            ],
+            [
+              153.85,
+              355.24
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.967,
+        "inference": 13.716,
+        "postprocess": 3.913
+      }
+    },
+    {
+      "filename": "IMG20220224162657_jpg.rf.fdd845a5eebadb227502cf00e4d00235.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.940424,
+          "obb": {
+            "center_x": 152.44,
+            "center_y": 291.08,
+            "width": 248.06,
+            "height": 195.05,
+            "angle_radians": 0.015167
+          },
+          "polygon": [
+            [
+              274.98,
+              390.47
+            ],
+            [
+              277.94,
+              195.44
+            ],
+            [
+              29.91,
+              191.68
+            ],
+            [
+              26.95,
+              386.71
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.476147,
+          "obb": {
+            "center_x": 369.0,
+            "center_y": 260.48,
+            "width": 96.01,
+            "height": 321.53,
+            "angle_radians": 0.017397
+          },
+          "polygon": [
+            [
+              414.21,
+              422.05
+            ],
+            [
+              419.8,
+              100.57
+            ],
+            [
+              323.8,
+              98.9
+            ],
+            [
+              318.21,
+              420.38
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 7.131,
+        "inference": 10.222,
+        "postprocess": 3.889
+      }
+    },
+    {
+      "filename": "IMG20220224164831_jpg.rf.d96adf754c1ada8599ffa3e069306f2c.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.895145,
+          "obb": {
+            "center_x": 154.06,
+            "center_y": 287.36,
+            "width": 299.45,
+            "height": 211.07,
+            "angle_radians": 0.004588
+          },
+          "polygon": [
+            [
+              303.3,
+              393.58
+            ],
+            [
+              304.27,
+              182.52
+            ],
+            [
+              4.82,
+              181.14
+            ],
+            [
+              3.85,
+              392.21
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.094,
+        "inference": 8.773,
+        "postprocess": 4.141
+      }
+    },
+    {
+      "filename": "IMG20220224172433_jpg.rf.382a15cfc123a0b8793aa1434723dcb0.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.921945,
+          "obb": {
+            "center_x": 218.36,
+            "center_y": 156.29,
+            "width": 210.7,
+            "height": 193.51,
+            "angle_radians": 0.016796
+          },
+          "polygon": [
+            [
+              322.06,
+              254.8
+            ],
+            [
+              325.31,
+              61.32
+            ],
+            [
+              114.65,
+              57.78
+            ],
+            [
+              111.4,
+              251.26
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.757,
+        "inference": 11.536,
+        "postprocess": 4.557
+      }
+    },
+    {
+      "filename": "IMG20220224173827_jpg.rf.5c8102cba4aa85cb091528413d38e4f4.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.888397,
+          "obb": {
+            "center_x": 178.44,
+            "center_y": 218.93,
+            "width": 152.31,
+            "height": 141.77,
+            "angle_radians": 0.01882
+          },
+          "polygon": [
+            [
+              253.25,
+              291.24
+            ],
+            [
+              255.91,
+              149.49
+            ],
+            [
+              103.63,
+              146.62
+            ],
+            [
+              100.97,
+              288.37
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.402,
+        "inference": 12.778,
+        "postprocess": 4.188
+      }
+    },
+    {
+      "filename": "IMG20220224173902_jpg.rf.0b969822a15aaf90ba11948223b48017.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.922986,
+          "obb": {
+            "center_x": 174.14,
+            "center_y": 169.57,
+            "width": 237.44,
+            "height": 210.54,
+            "angle_radians": 0.008802
+          },
+          "polygon": [
+            [
+              291.92,
+              275.88
+            ],
+            [
+              293.78,
+              65.35
+            ],
+            [
+              56.35,
+              63.26
+            ],
+            [
+              54.5,
+              273.79
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.226,
+        "inference": 15.104,
+        "postprocess": 5.396
+      }
+    },
+    {
+      "filename": "IMG20220224175610_jpg.rf.74af98392d602c524883bca535779f14.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.921618,
+          "obb": {
+            "center_x": 215.34,
+            "center_y": 245.93,
+            "width": 212.35,
+            "height": 164.16,
+            "angle_radians": 0.016714
+          },
+          "polygon": [
+            [
+              320.13,
+              329.77
+            ],
+            [
+              322.87,
+              165.63
+            ],
+            [
+              110.55,
+              162.08
+            ],
+            [
+              107.81,
+              326.22
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.561872,
+          "obb": {
+            "center_x": 117.19,
+            "center_y": 12.8,
+            "width": 249.1,
+            "height": 30.74,
+            "angle_radians": 0.033709
+          },
+          "polygon": [
+            [
+              241.15,
+              32.36
+            ],
+            [
+              242.18,
+              1.63
+            ],
+            [
+              -6.77,
+              -6.76
+            ],
+            [
+              -7.81,
+              23.96
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 7.437,
+        "inference": 15.08,
+        "postprocess": 6.121
+      }
+    },
+    {
+      "filename": "IMG20220224203247_jpg.rf.07fde86087b6ddca256ad25349f5766b.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.931587,
+          "obb": {
+            "center_x": 181.58,
+            "center_y": 241.74,
+            "width": 251.33,
+            "height": 211.58,
+            "angle_radians": 0.0124
+          },
+          "polygon": [
+            [
+              305.92,
+              349.07
+            ],
+            [
+              308.54,
+              137.51
+            ],
+            [
+              57.23,
+              134.4
+            ],
+            [
+              54.61,
+              345.96
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.327,
+        "inference": 11.862,
+        "postprocess": 3.642
+      }
+    },
+    {
+      "filename": "IMG20220224204240_jpg.rf.a2abb196819a4cf647dadeb77fcf9a4e.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.927007,
+          "obb": {
+            "center_x": 267.67,
+            "center_y": 198.86,
+            "width": 233.98,
+            "height": 213.37,
+            "angle_radians": 0.018197
+          },
+          "polygon": [
+            [
+              382.7,
+              307.66
+            ],
+            [
+              386.58,
+              94.33
+            ],
+            [
+              152.64,
+              90.07
+            ],
+            [
+              148.76,
+              303.4
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.46,
+        "inference": 11.085,
+        "postprocess": 3.511
+      }
+    },
+    {
+      "filename": "IMG20220224204553_jpg.rf.14a18c1a3d9f6c8ca59ce012a765e63c.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.938463,
+          "obb": {
+            "center_x": 213.94,
+            "center_y": 259.33,
+            "width": 285.13,
+            "height": 205.94,
+            "angle_radians": 0.013858
+          },
+          "polygon": [
+            [
+              355.06,
+              364.27
+            ],
+            [
+              357.91,
+              158.35
+            ],
+            [
+              72.81,
+              154.4
+            ],
+            [
+              69.96,
+              360.32
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.448,
+        "inference": 9.32,
+        "postprocess": 4.151
+      }
+    },
+    {
+      "filename": "IMG20220224231039_jpg.rf.8a2cc99f4a6f88db64a689916cd2d09a.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.938441,
+          "obb": {
+            "center_x": 153.26,
+            "center_y": 285.37,
+            "width": 309.15,
+            "height": 263.48,
+            "angle_radians": 0.024542
+          },
+          "polygon": [
+            [
+              304.55,
+              420.87
+            ],
+            [
+              311.02,
+              157.46
+            ],
+            [
+              1.96,
+              149.88
+            ],
+            [
+              -4.51,
+              413.28
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.824,
+        "inference": 10.643,
+        "postprocess": 4.921
+      }
+    },
+    {
+      "filename": "IMG20220224231257_jpg.rf.f67dc296db2b6f203c9587044f6ddb82.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.930948,
+          "obb": {
+            "center_x": 270.54,
+            "center_y": 280.55,
+            "width": 297.81,
+            "height": 263.91,
+            "angle_radians": 0.017256
+          },
+          "polygon": [
+            [
+              417.14,
+              415.06
+            ],
+            [
+              421.69,
+              151.19
+            ],
+            [
+              123.93,
+              146.05
+            ],
+            [
+              119.38,
+              409.92
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.656,
+        "inference": 9.841,
+        "postprocess": 7.232
+      }
+    },
+    {
+      "filename": "IMG20220224231313_jpg.rf.f8b0cc0a429774fac93639b5b39a2f97.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.93545,
+          "obb": {
+            "center_x": 185.81,
+            "center_y": 292.35,
+            "width": 362.04,
+            "height": 238.59,
+            "angle_radians": 0.01977
+          },
+          "polygon": [
+            [
+              364.43,
+              415.21
+            ],
+            [
+              369.15,
+              176.66
+            ],
+            [
+              7.18,
+              169.5
+            ],
+            [
+              2.47,
+              408.05
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.117,
+        "inference": 9.442,
+        "postprocess": 3.501
+      }
+    },
+    {
+      "filename": "IMG20220224231920_jpg.rf.598504f5e1a1e49201337b7f5d14164b.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.94169,
+          "obb": {
+            "center_x": 138.32,
+            "center_y": 287.03,
+            "width": 273.92,
+            "height": 241.82,
+            "angle_radians": 0.019605
+          },
+          "polygon": [
+            [
+              272.89,
+              410.6
+            ],
+            [
+              277.63,
+              168.82
+            ],
+            [
+              3.76,
+              163.45
+            ],
+            [
+              -0.98,
+              405.23
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.936,
+        "inference": 10.319,
+        "postprocess": 3.858
+      }
+    },
+    {
+      "filename": "IMG20220224232127_jpg.rf.48774ed41a01d3335d0185ee48ae04ac.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.937343,
+          "obb": {
+            "center_x": 292.67,
+            "center_y": 303.61,
+            "width": 261.52,
+            "height": 222.37,
+            "angle_radians": 0.011332
+          },
+          "polygon": [
+            [
+              422.16,
+              416.27
+            ],
+            [
+              424.68,
+              193.92
+            ],
+            [
+              163.18,
+              190.95
+            ],
+            [
+              160.66,
+              413.31
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.611,
+        "inference": 13.39,
+        "postprocess": 5.535
+      }
+    },
+    {
+      "filename": "IMG20220224232135_01_jpg.rf.7a31ce659786adb7c5d200436e2bac80.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.937933,
+          "obb": {
+            "center_x": 170.66,
+            "center_y": 297.71,
+            "width": 290.61,
+            "height": 214.86,
+            "angle_radians": 0.006969
+          },
+          "polygon": [
+            [
+              315.21,
+              406.15
+            ],
+            [
+              316.71,
+              191.29
+            ],
+            [
+              26.11,
+              189.27
+            ],
+            [
+              24.61,
+              404.12
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.649,
+        "inference": 11.645,
+        "postprocess": 3.776
+      }
+    },
+    {
+      "filename": "IMG20220224232220_jpg.rf.b3660b3c3585c0560a2a862605aa48f0.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.931132,
+          "obb": {
+            "center_x": 288.65,
+            "center_y": 290.78,
+            "width": 274.66,
+            "height": 248.5,
+            "angle_radians": 0.01343
+          },
+          "polygon": [
+            [
+              424.3,
+              416.86
+            ],
+            [
+              427.64,
+              168.38
+            ],
+            [
+              153.0,
+              164.69
+            ],
+            [
+              149.67,
+              413.17
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.539,
+        "inference": 12.263,
+        "postprocess": 3.74
+      }
+    },
+    {
+      "filename": "IMG20220224232228_jpg.rf.0db0c904ad66c79426706cbb2f12600f.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.924682,
+          "obb": {
+            "center_x": 150.96,
+            "center_y": 281.35,
+            "width": 291.4,
+            "height": 224.87,
+            "angle_radians": 0.00235
+          },
+          "polygon": [
+            [
+              296.39,
+              394.13
+            ],
+            [
+              296.92,
+              169.26
+            ],
+            [
+              5.52,
+              168.58
+            ],
+            [
+              5.0,
+              393.45
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.333,
+        "inference": 9.866,
+        "postprocess": 3.902
+      }
+    },
+    {
+      "filename": "IMG20220224232316_01_jpg.rf.51b776ce7eff98541e1bcae32dfebc71.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.92456,
+          "obb": {
+            "center_x": 149.35,
+            "center_y": 308.44,
+            "width": 291.68,
+            "height": 208.47,
+            "angle_radians": 0.005132
+          },
+          "polygon": [
+            [
+              294.66,
+              413.42
+            ],
+            [
+              295.73,
+              204.96
+            ],
+            [
+              4.05,
+              203.46
+            ],
+            [
+              2.98,
+              411.93
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.761316,
+          "obb": {
+            "center_x": 250.78,
+            "center_y": 111.12,
+            "width": 356.98,
+            "height": 219.21,
+            "angle_radians": -0.002059
+          },
+          "polygon": [
+            [
+              429.49,
+              220.36
+            ],
+            [
+              429.04,
+              1.15
+            ],
+            [
+              72.06,
+              1.88
+            ],
+            [
+              72.51,
+              221.09
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 7.69,
+        "inference": 10.352,
+        "postprocess": 4.834
+      }
+    },
+    {
+      "filename": "IMG20220224232426_jpg.rf.88ff3f406efc214cf946caf22c0e7405.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.931097,
+          "obb": {
+            "center_x": 272.08,
+            "center_y": 288.18,
+            "width": 297.38,
+            "height": 256.61,
+            "angle_radians": 0.01917
+          },
+          "polygon": [
+            [
+              418.28,
+              419.31
+            ],
+            [
+              423.2,
+              162.75
+            ],
+            [
+              125.87,
+              157.05
+            ],
+            [
+              120.96,
+              413.61
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.236,
+        "inference": 9.992,
+        "postprocess": 3.713
+      }
+    },
+    {
+      "filename": "IMG20220226132231_jpg.rf.3001ca55dfc1e38e3f6929107b45df91.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.900602,
+          "obb": {
+            "center_x": 209.79,
+            "center_y": 190.63,
+            "width": 238.07,
+            "height": 147.89,
+            "angle_radians": 0.005955
+          },
+          "polygon": [
+            [
+              328.39,
+              265.29
+            ],
+            [
+              329.27,
+              117.4
+            ],
+            [
+              91.2,
+              115.98
+            ],
+            [
+              90.32,
+              263.87
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.389,
+        "inference": 11.813,
+        "postprocess": 5.162
+      }
+    },
+    {
+      "filename": "IMG20220226132331_jpg.rf.96fce8f7cbb1117f93fbdf918b2fe5bc.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.907116,
+          "obb": {
+            "center_x": 236.16,
+            "center_y": 161.31,
+            "width": 240.88,
+            "height": 135.28,
+            "angle_radians": 0.003398
+          },
+          "polygon": [
+            [
+              356.37,
+              229.36
+            ],
+            [
+              356.83,
+              94.08
+            ],
+            [
+              115.95,
+              93.26
+            ],
+            [
+              115.49,
+              228.54
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.715,
+        "inference": 9.488,
+        "postprocess": 3.706
+      }
+    },
+    {
+      "filename": "IMG20220226132351_jpg.rf.6c6e4110d15bcd0e01868ad1fe647a25.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.907231,
+          "obb": {
+            "center_x": 210.49,
+            "center_y": 197.7,
+            "width": 254.22,
+            "height": 144.5,
+            "angle_radians": 0.007373
+          },
+          "polygon": [
+            [
+              337.06,
+              270.89
+            ],
+            [
+              338.13,
+              126.39
+            ],
+            [
+              83.92,
+              124.52
+            ],
+            [
+              82.85,
+              269.01
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.678428,
+          "obb": {
+            "center_x": 251.66,
+            "center_y": 63.98,
+            "width": 246.84,
+            "height": 135.87,
+            "angle_radians": 0.007581
+          },
+          "polygon": [
+            [
+              374.56,
+              132.84
+            ],
+            [
+              375.59,
+              -3.02
+            ],
+            [
+              128.76,
+              -4.89
+            ],
+            [
+              127.73,
+              130.97
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.350942,
+          "obb": {
+            "center_x": 383.65,
+            "center_y": 52.89,
+            "width": 64.17,
+            "height": 109.01,
+            "angle_radians": 0.014467
+          },
+          "polygon": [
+            [
+              414.94,
+              107.85
+            ],
+            [
+              416.52,
+              -1.15
+            ],
+            [
+              352.36,
+              -2.08
+            ],
+            [
+              350.78,
+              106.92
+            ]
+          ]
+        }
+      ],
+      "detection_count": 3,
+      "speed_ms": {
+        "preprocess": 8.344,
+        "inference": 10.501,
+        "postprocess": 3.63
+      }
+    },
+    {
+      "filename": "IMG20220226133131_jpg.rf.80d4b0e94cb755b69534a1fc61aeb4ea.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.898945,
+          "obb": {
+            "center_x": 221.94,
+            "center_y": 187.96,
+            "width": 273.33,
+            "height": 261.75,
+            "angle_radians": 0.004649
+          },
+          "polygon": [
+            [
+              358.0,
+              319.46
+            ],
+            [
+              359.21,
+              57.72
+            ],
+            [
+              85.88,
+              56.45
+            ],
+            [
+              84.66,
+              318.19
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.402285,
+          "obb": {
+            "center_x": 73.54,
+            "center_y": 78.61,
+            "width": 150.57,
+            "height": 172.59,
+            "angle_radians": 0.032346
+          },
+          "polygon": [
+            [
+              146.0,
+              167.29
+            ],
+            [
+              151.58,
+              -5.2
+            ],
+            [
+              1.08,
+              -10.07
+            ],
+            [
+              -4.5,
+              162.42
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 8.528,
+        "inference": 13.179,
+        "postprocess": 6.108
+      }
+    },
+    {
+      "filename": "IMG20220226202104_jpg.rf.fbd0a8efd2ab3c4054fd02bc44dd08e3.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.901537,
+          "obb": {
+            "center_x": 145.55,
+            "center_y": 259.82,
+            "width": 164.52,
+            "height": 134.7,
+            "angle_radians": 0.00364
+          },
+          "polygon": [
+            [
+              227.57,
+              327.46
+            ],
+            [
+              228.06,
+              192.77
+            ],
+            [
+              63.54,
+              192.17
+            ],
+            [
+              63.05,
+              326.86
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.48106,
+          "obb": {
+            "center_x": 315.41,
+            "center_y": 347.42,
+            "width": 187.32,
+            "height": 143.13,
+            "angle_radians": 0.017438
+          },
+          "polygon": [
+            [
+              407.81,
+              420.61
+            ],
+            [
+              410.3,
+              277.5
+            ],
+            [
+              223.01,
+              274.24
+            ],
+            [
+              220.51,
+              417.35
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 8.175,
+        "inference": 16.327,
+        "postprocess": 5.807
+      }
+    },
+    {
+      "filename": "IMG20220226202114_jpg.rf.47a6eb40c8abfb0f792fef8f6bd210d1.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.923026,
+          "obb": {
+            "center_x": 188.71,
+            "center_y": 274.05,
+            "width": 252.83,
+            "height": 181.05,
+            "angle_radians": 0.006476
+          },
+          "polygon": [
+            [
+              314.53,
+              365.39
+            ],
+            [
+              315.7,
+              184.35
+            ],
+            [
+              62.88,
+              182.71
+            ],
+            [
+              61.71,
+              363.76
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.345,
+        "inference": 11.051,
+        "postprocess": 4.778
+      }
+    },
+    {
+      "filename": "IMG20220226202121_jpg.rf.eeb0d3e9334404330b23ecc66ac61f1a.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.92415,
+          "obb": {
+            "center_x": 176.02,
+            "center_y": 219.11,
+            "width": 190.25,
+            "height": 148.53,
+            "angle_radians": 0.011215
+          },
+          "polygon": [
+            [
+              270.3,
+              294.43
+            ],
+            [
+              271.97,
+              145.91
+            ],
+            [
+              81.74,
+              143.78
+            ],
+            [
+              80.07,
+              292.3
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.073,
+        "inference": 10.557,
+        "postprocess": 4.131
+      }
+    },
+    {
+      "filename": "IMG20220226212050_jpg.rf.15574010b261a9992e14559262035540.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.868515,
+          "obb": {
+            "center_x": 167.63,
+            "center_y": 267.81,
+            "width": 181.94,
+            "height": 114.24,
+            "angle_radians": 0.004104
+          },
+          "polygon": [
+            [
+              258.36,
+              325.3
+            ],
+            [
+              258.83,
+              211.06
+            ],
+            [
+              76.9,
+              210.31
+            ],
+            [
+              76.43,
+              324.55
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.29,
+        "inference": 9.885,
+        "postprocess": 3.719
+      }
+    },
+    {
+      "filename": "IMG20220226225516_jpg.rf.001cb5c5b58441b8cf99a674fc4fcf62.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.88718,
+          "obb": {
+            "center_x": 236.91,
+            "center_y": 222.22,
+            "width": 214.75,
+            "height": 127.84,
+            "angle_radians": 0.006705
+          },
+          "polygon": [
+            [
+              343.85,
+              286.86
+            ],
+            [
+              344.71,
+              159.02
+            ],
+            [
+              129.96,
+              157.58
+            ],
+            [
+              129.1,
+              285.42
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.853851,
+          "obb": {
+            "center_x": 117.4,
+            "center_y": 65.49,
+            "width": 225.55,
+            "height": 128.11,
+            "angle_radians": 0.004564
+          },
+          "polygon": [
+            [
+              229.89,
+              130.05
+            ],
+            [
+              230.47,
+              1.95
+            ],
+            [
+              4.92,
+              0.92
+            ],
+            [
+              4.34,
+              129.02
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.538351,
+          "obb": {
+            "center_x": 147.4,
+            "center_y": 347.96,
+            "width": 272.73,
+            "height": 133.31,
+            "angle_radians": 0.014817
+          },
+          "polygon": [
+            [
+              282.76,
+              416.63
+            ],
+            [
+              284.74,
+              283.33
+            ],
+            [
+              12.04,
+              279.29
+            ],
+            [
+              10.06,
+              412.59
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.494061,
+          "obb": {
+            "center_x": 330.48,
+            "center_y": 121.09,
+            "width": 196.5,
+            "height": 253.15,
+            "angle_radians": 0.008
+          },
+          "polygon": [
+            [
+              427.71,
+              248.44
+            ],
+            [
+              429.73,
+              -4.7
+            ],
+            [
+              233.24,
+              -6.27
+            ],
+            [
+              231.22,
+              246.87
+            ]
+          ]
+        }
+      ],
+      "detection_count": 4,
+      "speed_ms": {
+        "preprocess": 8.226,
+        "inference": 8.979,
+        "postprocess": 4.425
+      }
+    },
+    {
+      "filename": "IMG20220226234739_jpg.rf.dc7b97b8094109221e3eaac2a62c12cb.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.865435,
+          "obb": {
+            "center_x": 252.12,
+            "center_y": 217.15,
+            "width": 254.36,
+            "height": 226.92,
+            "angle_radians": 0.004642
+          },
+          "polygon": [
+            [
+              378.77,
+              331.2
+            ],
+            [
+              379.83,
+              104.29
+            ],
+            [
+              125.47,
+              103.1
+            ],
+            [
+              124.41,
+              330.02
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.039,
+        "inference": 11.357,
+        "postprocess": 4.114
+      }
+    },
+    {
+      "filename": "IMG20220226234804_jpg.rf.9171ea852102f65ed018f667be46a8b1.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.885284,
+          "obb": {
+            "center_x": 223.76,
+            "center_y": 279.89,
+            "width": 362.87,
+            "height": 213.71,
+            "angle_radians": 0.007602
+          },
+          "polygon": [
+            [
+              404.38,
+              388.12
+            ],
+            [
+              406.0,
+              174.41
+            ],
+            [
+              43.14,
+              171.65
+            ],
+            [
+              41.52,
+              385.36
+            ]
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "no-gloves",
+          "confidence": 0.383056,
+          "obb": {
+            "center_x": 286.83,
+            "center_y": 64.33,
+            "width": 253.92,
+            "height": 141.92,
+            "angle_radians": -0.004576
+          },
+          "polygon": [
+            [
+              414.12,
+              134.71
+            ],
+            [
+              413.47,
+              -7.21
+            ],
+            [
+              159.55,
+              -6.05
+            ],
+            [
+              160.2,
+              135.87
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.376082,
+          "obb": {
+            "center_x": 278.13,
+            "center_y": 66.15,
+            "width": 271.43,
+            "height": 136.53,
+            "angle_radians": 0.003958
+          },
+          "polygon": [
+            [
+              413.57,
+              134.95
+            ],
+            [
+              414.11,
+              -1.58
+            ],
+            [
+              142.68,
+              -2.65
+            ],
+            [
+              142.14,
+              133.88
+            ]
+          ]
+        }
+      ],
+      "detection_count": 3,
+      "speed_ms": {
+        "preprocess": 6.875,
+        "inference": 10.317,
+        "postprocess": 3.818
+      }
+    },
+    {
+      "filename": "IMG20220227122518_jpg.rf.ba593bdeb263da3f5eee010fcbbecd6b.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.920426,
+          "obb": {
+            "center_x": 200.0,
+            "center_y": 162.66,
+            "width": 326.3,
+            "height": 199.1,
+            "angle_radians": 0.005232
+          },
+          "polygon": [
+            [
+              362.62,
+              263.06
+            ],
+            [
+              363.67,
+              63.96
+            ],
+            [
+              37.37,
+              62.25
+            ],
+            [
+              36.33,
+              261.35
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.828444,
+          "obb": {
+            "center_x": 292.87,
+            "center_y": 299.29,
+            "width": 250.97,
+            "height": 237.12,
+            "angle_radians": 0.016808
+          },
+          "polygon": [
+            [
+              416.35,
+              419.94
+            ],
+            [
+              420.33,
+              182.85
+            ],
+            [
+              169.39,
+              178.63
+            ],
+            [
+              165.41,
+              415.72
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 6.367,
+        "inference": 9.78,
+        "postprocess": 3.795
+      }
+    },
+    {
+      "filename": "IMG20220227124940_jpg.rf.4ee2aea24d1ff187dd559e3c69190fe4.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.929813,
+          "obb": {
+            "center_x": 213.2,
+            "center_y": 279.31,
+            "width": 291.86,
+            "height": 259.52,
+            "angle_radians": 0.010351
+          },
+          "polygon": [
+            [
+              357.78,
+              410.57
+            ],
+            [
+              360.47,
+              151.06
+            ],
+            [
+              68.62,
+              148.04
+            ],
+            [
+              65.93,
+              407.55
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.852,
+        "inference": 9.196,
+        "postprocess": 3.808
+      }
+    },
+    {
+      "filename": "IMG_20220228_233155_jpg.rf.f96a60099d2e6a38c39699011bdf545d.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.944856,
+          "obb": {
+            "center_x": 191.33,
+            "center_y": 198.45,
+            "width": 289.98,
+            "height": 233.54,
+            "angle_radians": 0.019649
+          },
+          "polygon": [
+            [
+              333.99,
+              318.05
+            ],
+            [
+              338.58,
+              84.55
+            ],
+            [
+              48.66,
+              78.85
+            ],
+            [
+              44.07,
+              312.35
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.518774,
+          "obb": {
+            "center_x": 158.27,
+            "center_y": 350.66,
+            "width": 357.69,
+            "height": 134.14,
+            "angle_radians": 0.024794
+          },
+          "polygon": [
+            [
+              335.39,
+              422.14
+            ],
+            [
+              338.72,
+              288.04
+            ],
+            [
+              -18.86,
+              279.17
+            ],
+            [
+              -22.18,
+              413.27
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 9.239,
+        "inference": 14.067,
+        "postprocess": 3.601
+      }
+    },
+    {
+      "filename": "IMG_20220228_234148_jpg.rf.fcf5574a5aa788ec9ab59653e67cb266.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.939918,
+          "obb": {
+            "center_x": 213.71,
+            "center_y": 186.58,
+            "width": 306.03,
+            "height": 212.03,
+            "angle_radians": 0.013119
+          },
+          "polygon": [
+            [
+              365.32,
+              294.59
+            ],
+            [
+              368.1,
+              82.58
+            ],
+            [
+              62.09,
+              78.57
+            ],
+            [
+              59.31,
+              290.58
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.772536,
+          "obb": {
+            "center_x": 101.47,
+            "center_y": 390.98,
+            "width": 218.25,
+            "height": 55.22,
+            "angle_radians": 0.014062
+          },
+          "polygon": [
+            [
+              210.19,
+              420.12
+            ],
+            [
+              210.97,
+              364.91
+            ],
+            [
+              -7.26,
+              361.84
+            ],
+            [
+              -8.03,
+              417.06
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.539408,
+          "obb": {
+            "center_x": 222.0,
+            "center_y": 402.49,
+            "width": 302.91,
+            "height": 28.72,
+            "angle_radians": 0.01496
+          },
+          "polygon": [
+            [
+              373.22,
+              419.11
+            ],
+            [
+              373.65,
+              390.4
+            ],
+            [
+              70.78,
+              385.86
+            ],
+            [
+              70.35,
+              414.58
+            ]
+          ]
+        }
+      ],
+      "detection_count": 3,
+      "speed_ms": {
+        "preprocess": 9.132,
+        "inference": 15.73,
+        "postprocess": 6.225
+      }
+    },
+    {
+      "filename": "IMG_3823_JPG_jpg.rf.00a4c8056d3cb9fdec7714ab7530ae27.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.912086,
+          "obb": {
+            "center_x": 215.2,
+            "center_y": 168.44,
+            "width": 219.75,
+            "height": 252.18,
+            "angle_radians": 0.029201
+          },
+          "polygon": [
+            [
+              321.35,
+              297.69
+            ],
+            [
+              328.71,
+              45.61
+            ],
+            [
+              109.05,
+              39.2
+            ],
+            [
+              101.69,
+              291.27
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.419557,
+          "obb": {
+            "center_x": 101.07,
+            "center_y": 332.45,
+            "width": 203.64,
+            "height": 169.86,
+            "angle_radians": 0.008146
+          },
+          "polygon": [
+            [
+              202.19,
+              418.21
+            ],
+            [
+              203.58,
+              248.36
+            ],
+            [
+              -0.06,
+              246.7
+            ],
+            [
+              -1.44,
+              416.55
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 7.854,
+        "inference": 14.63,
+        "postprocess": 6.396
+      }
+    },
+    {
+      "filename": "IMG_3848_JPG_jpg.rf.c1d4701708686efccdc72b2d47a557e6.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.92794,
+          "obb": {
+            "center_x": 219.96,
+            "center_y": 208.73,
+            "width": 295.48,
+            "height": 280.14,
+            "angle_radians": 0.024156
+          },
+          "polygon": [
+            [
+              364.27,
+              352.33
+            ],
+            [
+              371.04,
+              72.27
+            ],
+            [
+              75.64,
+              65.13
+            ],
+            [
+              68.87,
+              345.2
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.08,
+        "inference": 13.716,
+        "postprocess": 3.918
+      }
+    },
+    {
+      "filename": "IMG_3855_JPG_jpg.rf.42ac16fcf4ff4a344394da3de3a3da0a.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.913537,
+          "obb": {
+            "center_x": 172.88,
+            "center_y": 229.36,
+            "width": 277.72,
+            "height": 261.47,
+            "angle_radians": 0.01229
+          },
+          "polygon": [
+            [
+              310.12,
+              361.79
+            ],
+            [
+              313.33,
+              100.34
+            ],
+            [
+              35.64,
+              96.93
+            ],
+            [
+              32.42,
+              358.38
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.085,
+        "inference": 9.774,
+        "postprocess": 5.059
+      }
+    },
+    {
+      "filename": "IMG_3861_JPG_jpg.rf.fd32bb4f05901c933d872022cbf24404.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.941304,
+          "obb": {
+            "center_x": 191.2,
+            "center_y": 176.61,
+            "width": 257.69,
+            "height": 233.88,
+            "angle_radians": 0.014098
+          },
+          "polygon": [
+            [
+              318.38,
+              295.36
+            ],
+            [
+              321.68,
+              61.5
+            ],
+            [
+              64.01,
+              57.86
+            ],
+            [
+              60.72,
+              291.72
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.959,
+        "inference": 10.811,
+        "postprocess": 3.916
+      }
+    },
+    {
+      "filename": "IMG_3868_JPG_jpg.rf.189abc1784a4e33a360b2ec7ded97c80.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.924301,
+          "obb": {
+            "center_x": 208.31,
+            "center_y": 206.9,
+            "width": 309.2,
+            "height": 247.8,
+            "angle_radians": 0.01903
+          },
+          "polygon": [
+            [
+              360.52,
+              333.72
+            ],
+            [
+              365.24,
+              85.97
+            ],
+            [
+              56.09,
+              80.08
+            ],
+            [
+              51.38,
+              327.84
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.334,
+        "inference": 10.557,
+        "postprocess": 3.761
+      }
+    },
+    {
+      "filename": "IMG_3880_JPG_jpg.rf.03de9fb9b1d858e2b8c921aead4fb87a.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.924062,
+          "obb": {
+            "center_x": 253.27,
+            "center_y": 174.09,
+            "width": 291.92,
+            "height": 284.09,
+            "angle_radians": 0.023217
+          },
+          "polygon": [
+            [
+              395.9,
+              319.48
+            ],
+            [
+              402.49,
+              35.47
+            ],
+            [
+              110.65,
+              28.69
+            ],
+            [
+              104.05,
+              312.7
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.9,
+        "inference": 11.316,
+        "postprocess": 4.324
+      }
+    },
+    {
+      "filename": "IMG_3891_JPG_jpg.rf.85e6e532a1d538d101db981ea2b06f6f.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.915823,
+          "obb": {
+            "center_x": 233.46,
+            "center_y": 230.43,
+            "width": 286.21,
+            "height": 271.47,
+            "angle_radians": 0.008882
+          },
+          "polygon": [
+            [
+              375.35,
+              367.44
+            ],
+            [
+              377.76,
+              95.97
+            ],
+            [
+              91.56,
+              93.43
+            ],
+            [
+              89.15,
+              364.89
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.932,
+        "inference": 11.062,
+        "postprocess": 3.705
+      }
+    },
+    {
+      "filename": "IMG_3892_JPG_jpg.rf.03781dfb1fe735e979c6816bcd67037b.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.910447,
+          "obb": {
+            "center_x": 240.83,
+            "center_y": 206.37,
+            "width": 210.33,
+            "height": 221.46,
+            "angle_radians": 0.031928
+          },
+          "polygon": [
+            [
+              342.41,
+              320.4
+            ],
+            [
+              349.48,
+              99.05
+            ],
+            [
+              139.26,
+              92.34
+            ],
+            [
+              132.19,
+              313.68
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.669,
+        "inference": 10.716,
+        "postprocess": 3.903
+      }
+    },
+    {
+      "filename": "IMG_3902_JPG_jpg.rf.548ef20d9576f2a08109659e08cb479f.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.894332,
+          "obb": {
+            "center_x": 205.44,
+            "center_y": 217.51,
+            "width": 197.85,
+            "height": 240.79,
+            "angle_radians": 0.029038
+          },
+          "polygon": [
+            [
+              300.82,
+              340.73
+            ],
+            [
+              307.81,
+              100.04
+            ],
+            [
+              110.05,
+              94.29
+            ],
+            [
+              103.06,
+              334.98
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.724,
+        "inference": 9.877,
+        "postprocess": 3.67
+      }
+    },
+    {
+      "filename": "IMG_3903_JPG_jpg.rf.004dba5727778525b4e164038151a813.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.934258,
+          "obb": {
+            "center_x": 170.1,
+            "center_y": 218.31,
+            "width": 245.35,
+            "height": 228.3,
+            "angle_radians": 0.01366
+          },
+          "polygon": [
+            [
+              291.21,
+              334.12
+            ],
+            [
+              294.32,
+              105.84
+            ],
+            [
+              49.0,
+              102.49
+            ],
+            [
+              45.88,
+              330.77
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.703,
+        "inference": 10.145,
+        "postprocess": 3.747
+      }
+    },
+    {
+      "filename": "IMG_3914_JPG_jpg.rf.cd337e4165ca6ee1325aef3a9a740bb7.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.910494,
+          "obb": {
+            "center_x": 211.15,
+            "center_y": 185.96,
+            "width": 341.62,
+            "height": 321.76,
+            "angle_radians": 0.017421
+          },
+          "polygon": [
+            [
+              379.14,
+              349.79
+            ],
+            [
+              384.74,
+              28.08
+            ],
+            [
+              43.17,
+              22.12
+            ],
+            [
+              37.56,
+              343.84
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.146,
+        "inference": 9.749,
+        "postprocess": 4.388
+      }
+    },
+    {
+      "filename": "S__34734225_jpg.rf.b2b20cc05cd6958ae30fa39e4cf523c7.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.86886,
+          "obb": {
+            "center_x": 259.65,
+            "center_y": 280.23,
+            "width": 162.33,
+            "height": 205.99,
+            "angle_radians": 0.018896
+          },
+          "polygon": [
+            [
+              338.86,
+              384.73
+            ],
+            [
+              342.75,
+              178.78
+            ],
+            [
+              180.45,
+              175.72
+            ],
+            [
+              176.56,
+              381.67
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.986,
+        "inference": 10.065,
+        "postprocess": 3.705
+      }
+    },
+    {
+      "filename": "S__34734237_jpg.rf.7e21b1feeb3e74de051d839f5c6a77b6.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.945286,
+          "obb": {
+            "center_x": 161.27,
+            "center_y": 220.46,
+            "width": 171.61,
+            "height": 123.69,
+            "angle_radians": 0.00987
+          },
+          "polygon": [
+            [
+              246.47,
+              283.15
+            ],
+            [
+              247.69,
+              159.46
+            ],
+            [
+              76.08,
+              157.76
+            ],
+            [
+              74.86,
+              281.45
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 4.996,
+        "inference": 10.393,
+        "postprocess": 4.063
+      }
+    },
+    {
+      "filename": "S__34734244_jpg.rf.e8aef4d05586048d9e7fadeb1a5d4e49.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.93974,
+          "obb": {
+            "center_x": 164.92,
+            "center_y": 261.04,
+            "width": 177.0,
+            "height": 135.44,
+            "angle_radians": 0.008378
+          },
+          "polygon": [
+            [
+              252.85,
+              329.5
+            ],
+            [
+              253.99,
+              194.06
+            ],
+            [
+              76.99,
+              192.58
+            ],
+            [
+              75.86,
+              328.02
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.484,
+        "inference": 10.162,
+        "postprocess": 4.261
+      }
+    },
+    {
+      "filename": "S__34734266_jpg.rf.d799b58974228353b830dc7617fb04d0.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.929998,
+          "obb": {
+            "center_x": 173.21,
+            "center_y": 198.82,
+            "width": 318.33,
+            "height": 207.14,
+            "angle_radians": 0.009411
+          },
+          "polygon": [
+            [
+              331.39,
+              303.89
+            ],
+            [
+              333.34,
+              96.76
+            ],
+            [
+              15.03,
+              93.76
+            ],
+            [
+              13.08,
+              300.89
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 4.568,
+        "inference": 11.539,
+        "postprocess": 4.037
+      }
+    },
+    {
+      "filename": "S__34734283_jpg.rf.ef0bff742a45819a994525cf84e05453.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.903499,
+          "obb": {
+            "center_x": 252.81,
+            "center_y": 206.65,
+            "width": 219.9,
+            "height": 215.71,
+            "angle_radians": 0.014461
+          },
+          "polygon": [
+            [
+              361.19,
+              316.09
+            ],
+            [
+              364.31,
+              100.4
+            ],
+            [
+              144.43,
+              97.22
+            ],
+            [
+              141.31,
+              312.91
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.365,
+        "inference": 14.047,
+        "postprocess": 5.027
+      }
+    },
+    {
+      "filename": "S__34734285_jpg.rf.1ca845534fb7f86f783ed439597643c6.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.947411,
+          "obb": {
+            "center_x": 226.58,
+            "center_y": 274.47,
+            "width": 207.18,
+            "height": 176.22,
+            "angle_radians": 0.011887
+          },
+          "polygon": [
+            [
+              329.11,
+              363.8
+            ],
+            [
+              331.21,
+              187.59
+            ],
+            [
+              124.04,
+              185.13
+            ],
+            [
+              121.95,
+              361.34
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.586,
+        "inference": 10.301,
+        "postprocess": 3.923
+      }
+    },
+    {
+      "filename": "S__34734296_jpg.rf.3c112181ad28d4d8d999ea618d3a4894.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.938881,
+          "obb": {
+            "center_x": 250.02,
+            "center_y": 204.28,
+            "width": 234.57,
+            "height": 184.05,
+            "angle_radians": 0.011909
+          },
+          "polygon": [
+            [
+              366.2,
+              297.7
+            ],
+            [
+              368.39,
+              113.66
+            ],
+            [
+              133.84,
+              110.87
+            ],
+            [
+              131.65,
+              294.91
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.379,
+        "inference": 10.827,
+        "postprocess": 3.878
+      }
+    },
+    {
+      "filename": "S__34734310_jpg.rf.debcbfc617ebce70482842ec466b1734.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.756725,
+          "obb": {
+            "center_x": 299.4,
+            "center_y": 260.5,
+            "width": 235.38,
+            "height": 240.57,
+            "angle_radians": 0.011004
+          },
+          "polygon": [
+            [
+              415.76,
+              382.07
+            ],
+            [
+              418.41,
+              141.52
+            ],
+            [
+              183.04,
+              138.93
+            ],
+            [
+              180.39,
+              379.48
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 4.621,
+        "inference": 11.11,
+        "postprocess": 3.62
+      }
+    },
+    {
+      "filename": "S__34734314_jpg.rf.0c4add302c83c02086af3dda4201d4c4.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.848707,
+          "obb": {
+            "center_x": 137.74,
+            "center_y": 212.18,
+            "width": 281.62,
+            "height": 236.89,
+            "angle_radians": 0.013493
+          },
+          "polygon": [
+            [
+              276.94,
+              332.52
+            ],
+            [
+              280.14,
+              95.65
+            ],
+            [
+              -1.45,
+              91.85
+            ],
+            [
+              -4.65,
+              328.72
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.256,
+        "inference": 9.818,
+        "postprocess": 3.605
+      }
+    },
+    {
+      "filename": "S__34734320_jpg.rf.43e918937c537da0269aa2b98c0bd9c5.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.902887,
+          "obb": {
+            "center_x": 255.48,
+            "center_y": 275.89,
+            "width": 172.06,
+            "height": 204.12,
+            "angle_radians": 0.02898
+          },
+          "polygon": [
+            [
+              338.51,
+              380.4
+            ],
+            [
+              344.43,
+              176.37
+            ],
+            [
+              172.45,
+              171.38
+            ],
+            [
+              166.53,
+              375.42
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 7.001,
+        "inference": 13.029,
+        "postprocess": 3.683
+      }
+    },
+    {
+      "filename": "S__34734347_jpg.rf.8962b64a097db6a84feb82a71e8dfab4.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.850008,
+          "obb": {
+            "center_x": 169.75,
+            "center_y": 263.72,
+            "width": 213.36,
+            "height": 168.08,
+            "angle_radians": -0.002984
+          },
+          "polygon": [
+            [
+              276.69,
+              347.44
+            ],
+            [
+              276.19,
+              179.36
+            ],
+            [
+              62.82,
+              180.0
+            ],
+            [
+              63.32,
+              348.08
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 8.178,
+        "inference": 11.304,
+        "postprocess": 3.859
+      }
+    },
+    {
+      "filename": "S__34734351_jpg.rf.becbfa9fd4b7933025c049b0964b1882.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.906509,
+          "obb": {
+            "center_x": 292.8,
+            "center_y": 272.12,
+            "width": 254.65,
+            "height": 252.28,
+            "angle_radians": 0.005631
+          },
+          "polygon": [
+            [
+              419.41,
+              398.97
+            ],
+            [
+              420.83,
+              146.7
+            ],
+            [
+              166.19,
+              145.26
+            ],
+            [
+              164.77,
+              397.54
+            ]
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.351319,
+          "obb": {
+            "center_x": 317.05,
+            "center_y": 51.13,
+            "width": 199.53,
+            "height": 103.76,
+            "angle_radians": 0.009942
+          },
+          "polygon": [
+            [
+              416.29,
+              104.0
+            ],
+            [
+              417.33,
+              0.25
+            ],
+            [
+              217.81,
+              -1.74
+            ],
+            [
+              216.77,
+              102.01
+            ]
+          ]
+        }
+      ],
+      "detection_count": 2,
+      "speed_ms": {
+        "preprocess": 4.917,
+        "inference": 17.443,
+        "postprocess": 4.985
+      }
+    },
+    {
+      "filename": "S__34734354_jpg.rf.ccfc04bc79233ca151230166118ee680.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.927135,
+          "obb": {
+            "center_x": 111.19,
+            "center_y": 290.64,
+            "width": 185.38,
+            "height": 176.96,
+            "angle_radians": 0.018196
+          },
+          "polygon": [
+            [
+              202.25,
+              380.79
+            ],
+            [
+              205.47,
+              203.86
+            ],
+            [
+              20.12,
+              200.49
+            ],
+            [
+              16.9,
+              377.41
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.748,
+        "inference": 9.507,
+        "postprocess": 4.038
+      }
+    },
+    {
+      "filename": "S__34734360_jpg.rf.1e2954ed2fb6bec1f8a6512e6b5dd78c.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.919486,
+          "obb": {
+            "center_x": 120.37,
+            "center_y": 280.4,
+            "width": 213.3,
+            "height": 186.06,
+            "angle_radians": 0.015495
+          },
+          "polygon": [
+            [
+              225.56,
+              375.07
+            ],
+            [
+              228.45,
+              189.04
+            ],
+            [
+              15.18,
+              185.73
+            ],
+            [
+              12.29,
+              371.77
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 5.2,
+        "inference": 10.792,
+        "postprocess": 3.855
+      }
+    },
+    {
+      "filename": "S__34734369_jpg.rf.124f8bc479216053fba70e2df695278e.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "gloves",
+          "confidence": 0.893583,
+          "obb": {
+            "center_x": 287.11,
+            "center_y": 156.0,
+            "width": 177.36,
+            "height": 204.51,
+            "angle_radians": 0.012001
+          },
+          "polygon": [
+            [
+              374.56,
+              259.31
+            ],
+            [
+              377.02,
+              54.82
+            ],
+            [
+              199.66,
+              52.69
+            ],
+            [
+              197.21,
+              257.18
+            ]
+          ]
+        }
+      ],
+      "detection_count": 1,
+      "speed_ms": {
+        "preprocess": 6.358,
+        "inference": 10.22,
+        "postprocess": 3.984
+      }
+    }
+  ]
+}

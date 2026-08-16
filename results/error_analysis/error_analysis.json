@@ -1,0 +1,62 @@
+{
+  "images": 109,
+  "ground_truth_instances": 102,
+  "predictions": 148,
+  "true_positives": 98,
+  "false_positives": 50,
+  "false_negatives": 4,
+  "low_confidence_predictions": 45,
+  "per_class": {
+    "gloves": {
+      "TP": 64,
+      "FP": 26,
+      "FN": 0,
+      "precision": 0.7111,
+      "recall": 1.0
+    },
+    "no-gloves": {
+      "TP": 34,
+      "FP": 24,
+      "FN": 4,
+      "precision": 0.5862,
+      "recall": 0.8947
+    }
+  },
+  "images_with_errors": [
+    "1596375200332_jpg.rf.8574268208347bc54f02ddb9c2c2078e.jpg",
+    "1596466851835_jpg.rf.00d50709572f544b4c13fe537ce041a8.jpg",
+    "1596612121382_jpg.rf.4f297287b3a78b59fe8d6a6c4c4e39a1.jpg",
+    "1596612534922_jpg.rf.0ce17bf524c5674c8ff57856d74f1aa7.jpg",
+    "1596676209065_jpg.rf.3df036f30841025b862af0b7d2a63e13.jpg",
+    "1596707552763_jpg.rf.d326d86b7f4649d3b7e6444c8c26840c.jpg",
+    "gloves-172_jpg.rf.f6effc76a946874095ba52ff51c561bc.jpg",
+    "gloves-255_jpg.rf.2afb1232bd447de9ae9453e4bbc05b6b.jpg",
+    "gloves-296_jpg.rf.2a4c42d05a6b040287eeb4863da2f076.jpg",
+    "gloves-318_jpg.rf.ecb4e940da347ee9fa95317a768f207b.jpg",
+    "gloves-40_jpg.rf.c8b46652b5afdc113c1c3163bde598f7.jpg",
+    "IMG20220224160925_jpg.rf.7b0094917147be3a872ebdd2d634202c.jpg",
+    "IMG20220224160936_jpg.rf.7317886f8299f4075ce33f5e51577f68.jpg",
+    "IMG20220224162651_jpg.rf.34446306cea0a994ae451229327f5d9d.jpg",
+    "IMG20220224162657_jpg.rf.fdd845a5eebadb227502cf00e4d00235.jpg",
+    "IMG20220224173827_jpg.rf.5c8102cba4aa85cb091528413d38e4f4.jpg",
+    "IMG20220224173902_jpg.rf.0b969822a15aaf90ba11948223b48017.jpg",
+    "IMG20220224175610_jpg.rf.74af98392d602c524883bca535779f14.jpg",
+    "IMG20220224204240_jpg.rf.a2abb196819a4cf647dadeb77fcf9a4e.jpg",
+    "IMG20220224232316_01_jpg.rf.51b776ce7eff98541e1bcae32dfebc71.jpg",
+    "IMG20220226132351_jpg.rf.6c6e4110d15bcd0e01868ad1fe647a25.jpg",
+    "IMG20220226133131_jpg.rf.80d4b0e94cb755b69534a1fc61aeb4ea.jpg",
+    "IMG20220226202104_jpg.rf.fbd0a8efd2ab3c4054fd02bc44dd08e3.jpg",
+    "IMG20220226202121_jpg.rf.eeb0d3e9334404330b23ecc66ac61f1a.jpg",
+    "IMG20220226212050_jpg.rf.15574010b261a9992e14559262035540.jpg",
+    "IMG20220226225516_jpg.rf.001cb5c5b58441b8cf99a674fc4fcf62.jpg",
+    "IMG20220226234804_jpg.rf.9171ea852102f65ed018f667be46a8b1.jpg",
+    "IMG20220227122518_jpg.rf.ba593bdeb263da3f5eee010fcbbecd6b.jpg",
+    "IMG_20220228_233155_jpg.rf.f96a60099d2e6a38c39699011bdf545d.jpg",
+    "IMG_20220228_234148_jpg.rf.fcf5574a5aa788ec9ab59653e67cb266.jpg",
+    "IMG_3823_JPG_jpg.rf.00a4c8056d3cb9fdec7714ab7530ae27.jpg",
+    "IMG_3892_JPG_jpg.rf.03781dfb1fe735e979c6816bcd67037b.jpg",
+    "S__34734347_jpg.rf.8962b64a097db6a84feb82a71e8dfab4.jpg",
+    "S__34734351_jpg.rf.becbfa9fd4b7933025c049b0964b1882.jpg",
+    "S__34734369_jpg.rf.124f8bc479216053fba70e2df695278e.jpg"
+  ]
+}
